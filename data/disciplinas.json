@@ -34,6 +34,10 @@
       {
         "titulo": "Visualizador de Árvores AVL <i>(Versão de testes)</i>",
         "url": "ferramentas/Visualizador_Arvore_AVL.html"
+      },      
+      {
+        "titulo": "Guia Interativo: Estruturas de Dados em Árvore (Linguagem C)",
+        "url": "ferramentas/Guia_Interativo_Estruturas_de_Dados_em_Arvore(C).html"
       },
       {
         "titulo": "Livro de Introdução ao C",
