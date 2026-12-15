@@ -10,7 +10,7 @@
     "materiais": [
             {
         "titulo": "Ementa da Disciplina",
-        "url": "disciplinas/2026.2/Lógica_Computacional_I/2026-2_Alexandre_COM06853_SI1.pdf"
+        "url": "disciplinas/2026.2/Logica_Computacional_I/2026-2_Alexandre_COM06853_SI1.pdf"
       },
       {
         "titulo": "Visualizador de Árvores AVL <i>(Versão de testes)</i>",
@@ -48,7 +48,7 @@
     "materiais": [
       {
         "titulo": "Ementa da Disciplina",
-        "url": "/disciplinas/2026.2/Linguagem_de_Programação/2026-2_Alexandre_COM10392_CC1.pdf"
+        "url": "/disciplinas/2026.2/Linguagens_de_Programacao/2026-2_Alexandre_COM10392_CC1.pdf"
       }
     ]
   }
