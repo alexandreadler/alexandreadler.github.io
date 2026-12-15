@@ -9,8 +9,12 @@
     "horarios": "Quinta e Sexta às 20h-22h, Sala 3 (Ciclo Básico - Prédio Novo).",
     "materiais": [
             {
-        "titulo": "Apresentação da Disciplina",
+        "titulo": "Ementa da Disciplina",
         "url": "/disciplinas/2026.2/Lógica_Computacional/01-Apresentação_Disciplina_LC.pdf"
+      },
+      {
+        "titulo": "Visualizador de Árvores AVL <i>(Versão de testes)</i>",
+        "url": "ferramentas/Visualizador_Arvore_AVL.html"
       }
     ]
   },
@@ -24,7 +28,7 @@
     "horarios": "Terça às 18h-20h: Lab 02 - Chi-chiu ou Sala 07 (Prédio Central) e Quinta às 18h-20h, Laboratório 1 (Prédio Chichiu).",
     "materiais": [
       {
-        "titulo": "Apresentação da Disciplina",
+        "titulo": "Ementa da Disciplina",
         "url": "/disciplinas/2026.2/Estruturas_de_Dados_I/01-Apresentação_Disciplina_EDI.pdf"
       },
       {
@@ -43,7 +47,7 @@
     "horarios": "Terça e Quinta às 10h-12h, Sala 4 (Prédio Central) ou Laboratório 1 (Prédio Chi-chiu).",
     "materiais": [
       {
-        "titulo": "Apresentação da Disciplina",
+        "titulo": "Ementa da Disciplina",
         "url": "/disciplinas/2026.2/Linguagem_de_Programação/01-Apresentação_Disciplina_LP.pdf"
       }
     ]
