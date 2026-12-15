@@ -11,10 +11,6 @@
             {
         "titulo": "Ementa da Disciplina",
         "url": "disciplinas/2026.2/Logica_Computacional_I/2026-2_Alexandre_COM06853_SI1.pdf"
-      },
-      {
-        "titulo": "Visualizador de Árvores AVL <i>(Versão de testes)</i>",
-        "url": "ferramentas/Visualizador_Arvore_AVL.html"
       }
     ]
   },
@@ -30,6 +26,10 @@
       {
         "titulo": "Ementa da Disciplina",
         "url": "disciplinas/2026.2/Estruturas_de_Dados_I/2026-2_Alexandre_COM06992_SI1.pdf"
+      },
+      {
+        "titulo": "Visualizador de Árvores AVL <i>(Versão de testes)</i>",
+        "url": "ferramentas/Visualizador_Arvore_AVL.html"
       },
       {
         "titulo": "Livro de Introdução ao C",
