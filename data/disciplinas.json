@@ -11,6 +11,10 @@
             {
         "titulo": "Ementa da Disciplina",
         "url": "disciplinas/2026.2/Logica_Computacional_I/2026-2_Alexandre_COM06853_SI1.pdf"
+      },      
+      {
+        "titulo": "Guia Interativo: Disciplina Lógica Computacional I <i>(Em construção)</i>",
+        "url": "ferramentas/Guia_Interativo_Logica_Computacional_I.html"
       }
     ]
   },
