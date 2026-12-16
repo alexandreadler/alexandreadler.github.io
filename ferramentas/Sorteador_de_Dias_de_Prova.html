@@ -10,22 +10,28 @@
       --success:#10b981; --danger:#ef4444; --glass-2: rgba(255,255,255,0.03);
       font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
     }
-    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071025 0%, #071a2b 60%);color:#e6eef6}
+    *, *::before, *::after { box-sizing: border-box; }
+    html,body{min-height:100%;margin:0;background:linear-gradient(180deg,#071025 0%, #071a2b 60%);color:#e6eef6}
     .app{max-width:1100px;margin:28px auto;padding:24px;border-radius:12px;background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.6)}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
     h1{font-size:20px;margin:0}
     p.lead{margin:4px 0 0;color:var(--muted);font-size:13px}
     .controls{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-    .control{background:var(--glass);padding:10px;border-radius:8px;display:flex;gap:8px;align-items:center}
-    label{font-size:13px;color:var(--muted)}
-    input[type=number], input[type=text], input[type=date], select{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px;border-radius:6px;color:inherit;color-scheme: dark;}
-    input[type=number], input[type=text]{width:86px;}
-    input[type=date]{width:125px;font-size:12px;}
+    .control{background:var(--glass);padding:8px 10px;border-radius:8px;display:flex;gap:8px;align-items:center}
+    label{font-size:13px;color:var(--muted);white-space:nowrap}
+    input[type=number], input[type=text], input[type=date], select{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:7px 8px;border-radius:6px;color:inherit;color-scheme: dark;}
+    input[type=number]{width:72px;}
+    input[type=text]{width:105px;}
+    input[type=date]{width:130px;font-size:12px;}
     select{font-size:12px;}
-    button{background:var(--accent);border:none;color:#042024;padding:10px 12px;border-radius:8px;cursor:pointer;font-weight:600;transition:opacity 0.2s}
+    button{background:var(--accent);border:none;color:#042024;padding:10px 12px;border-radius:8px;cursor:pointer;font-weight:600;transition:opacity 0.2s;font-size:13px}
     button:disabled{opacity:0.5;cursor:not-allowed}
-    button.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    button.secondary{background:transparent;border:1px solid rgba(255,255,255,0.1);color:var(--muted)}
     button.warn{background:var(--danger);color:white}
+
+    .board-toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px;}
+    .btn-group{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+
     .layout{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:20px}
     .board{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));padding:14px;border-radius:10px;height:640px;overflow:auto}
     .days{display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:12px}
@@ -33,15 +39,16 @@
     .day h2{margin:0;font-size:14px;line-height:1.4}
     .count{font-size:12px;color:var(--muted);margin-top:6px}
     .grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-    .student{width:56px;height:56px;background:var(--glass-2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:default;transition:transform .18s cubic-bezier(.2,.9,.2,1), box-shadow .18s;box-shadow: 0 6px 18px rgba(2,6,23,0.5)}
+    .student{width:52px;height:52px;background:var(--glass-2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:default;transition:transform .18s cubic-bezier(.2,.9,.2,1), box-shadow .18s;box-shadow: 0 6px 18px rgba(2,6,23,0.5)}
     .student.assigned{background:linear-gradient(180deg,var(--accent),#0aa49b);color:#002522;animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);}
-    .student.small{width:48px;height:36px;font-size:12px}
+    .student.small{width:44px;height:34px;font-size:12px}
     aside{background:var(--card);padding:14px;border-radius:10px;height:640px;overflow:auto}
-    .log{font-size:13px;color:var(--muted);line-height:1.45;max-height:180px;overflow-y:auto}
+    .log{font-size:13px;color:var(--muted);line-height:1.45;max-height:180px;overflow-y:auto;white-space:pre-line}
     .actions{display:flex;flex-direction:column;gap:8px}
     .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:100%;}
-    .seed{background:transparent;border:1px dashed rgba(255,255,255,0.06);padding:8px;border-radius:6px;color:var(--muted)}
+    .seed{background:transparent;border:1px dashed rgba(255,255,255,0.1);padding:8px;border-radius:6px;color:var(--muted)}
     footer{margin-top:16px;font-size:12px;color:var(--muted)}
+    footer ul{padding-left:18px;margin:6px 0 0}
     .highlight{color:var(--accent);font-weight:700}
     #dateControlsContainer{display:flex;gap:8px;flex-wrap:wrap;}
 
@@ -53,6 +60,42 @@
     @keyframes popIn {
       0% { transform: scale(0); opacity: 0; }
       100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Responsividade: Tablets e Celulares */
+    @media (max-width: 860px) {
+      .app{margin:0;padding:16px;border-radius:0;box-shadow:none}
+      header{flex-direction:column;align-items:stretch}
+      .meta{justify-content:flex-start}
+      .layout{grid-template-columns:1fr;gap:16px}
+      .board, aside{height:auto;max-height:none;overflow:visible}
+      aside{order:-1} /* Coloca o visor do sorteio no topo no mobile */
+      .day{min-height:180px}
+    }
+
+    @media (max-width: 520px) {
+      h1{font-size:18px}
+      .control{flex:1 1 calc(50% - 8px);justify-content:space-between}
+      #dateControlsContainer{width:100%}
+      #dateControlsContainer .control{flex:1 1 100%}
+      input[type=number], input[type=text], input[type=date], select{width:auto;min-width:95px;text-align:right}
+      input[type=text]{text-align:left}
+      .board-toolbar{flex-direction:column;align-items:stretch}
+      .btn-group{width:100%}
+      .btn-group button{flex:1 1 auto;text-align:center}
+      .days{grid-template-columns:1fr}
+      .student{width:44px;height:44px;font-size:14px}
+      .student.small{width:38px;height:30px;font-size:11px}
+    }
+
+    @media print {
+      body{background:#fff;color:#000}
+      .app{box-shadow:none;margin:0;padding:0}
+      .meta, .board-toolbar, aside{display:none !important}
+      .layout{display:block}
+      .board{height:auto;overflow:visible;padding:0}
+      .day{border:1px solid #ccc;background:#fff;color:#000;min-height:auto;margin-bottom:16px;break-inside:avoid}
+      .student{border:1px solid #999;box-shadow:none;color:#000 !important;background:#f3f4f6 !important}
     }
   </style>
 </head>
@@ -102,13 +145,13 @@
 
     <div class="layout">
       <div class="board">
-        <div style="display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px;">
-          <div style="display:flex;gap:8px;align-items:center">
+        <div class="board-toolbar">
+          <div class="btn-group">
             <button id="shuffleBtn">Embaralhar</button>
             <button id="assignBtn" class="secondary">Sortear e Distribuir</button>
             <button id="resetBtn" class="secondary">Resetar</button>
           </div>
-          <div style="display:flex;gap:8px">
+          <div class="btn-group">
             <button id="exportBtn" class="secondary">Exportar CSV</button>
             <button id="printBtn" class="secondary">Imprimir</button>
           </div>
@@ -153,7 +196,6 @@
   </div>
 
   <script>
-    // Utility: seeded random (Mulberry32) to allow reproducible shuffles
     function mulberry32(a) {
       return function() {
         var t = a += 0x6D2B79F5;
@@ -171,7 +213,6 @@
       return hash >>> 0;
     }
 
-    // DOM refs
     const studentsInput = document.getElementById('students');
     const perDayInput = document.getElementById('perDay');
     const seedInput = document.getElementById('seed');
@@ -190,7 +231,6 @@
     const displaySeed = document.getElementById('displaySeed');
     const bingoDisplay = document.getElementById('bingoDisplay');
 
-    // State
     let students = [];
     let shuffled = [];
     let assigned = {};
@@ -209,7 +249,6 @@
       for (let i = 1; i <= numDays; i++) {
         assigned[`day${i}`] = [];
 
-        // Dynamic input control
         const controlDiv = document.createElement('div');
         controlDiv.className = 'control';
         const label = document.createElement('label');
@@ -225,7 +264,6 @@
         controlDiv.appendChild(input);
         dateControlsContainer.appendChild(controlDiv);
 
-        // Dynamic day card
         const dayDiv = document.createElement('div');
         dayDiv.className = 'day';
         dayDiv.id = `day${i}`;
@@ -416,7 +454,6 @@
         const studentNumber = shuffled[index];
         bingoDisplay.innerText = studentNumber;
 
-        // Atribuição sequencial aos dias conforme os limites de capacidade
         for (let d = 1; d <= numDays; d++) {
           if (assigned[`day${d}`].length < perDay) {
             assigned[`day${d}`].push(studentNumber);
@@ -452,7 +489,6 @@
       document.body.removeChild(link);
     }
 
-    // Listeners
     numDaysSelect.addEventListener('change', renderDaysControls);
     studentsInput.addEventListener('change', resetState);
     shuffleBtn.addEventListener('click', runShuffle);
@@ -461,7 +497,6 @@
     exportBtn.addEventListener('click', exportCSV);
     printBtn.addEventListener('click', () => window.print());
 
-    // Init
     renderDaysControls();
   </script>
 </body>
