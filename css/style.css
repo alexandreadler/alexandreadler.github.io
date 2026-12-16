@@ -118,4 +118,9 @@ h2 { margin-bottom: 20px; }
     width: max-content;
     padding: 10px;
   }
+ /* Faz com que a URL quebre para a linha de baixo assim que atingir a borda direita do card, sem 'empurrar' o layout. */
+  .card a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
 }
