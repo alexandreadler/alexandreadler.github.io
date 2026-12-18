@@ -15,5 +15,23 @@
       "data": "15-12-2026 à 21-12-2026",
       "descricao": "Semana de Provas Finais."
     }
+  ],
+
+    "2027/1": [
+    {
+      "titulo": "Início do Semestre Letivo 2027/1",
+      "data": "08-03-2027",
+      "descricao": "Início do Semestre Letivo."
+    },
+    {
+      "titulo": "Último dia letivo do semestre 2027/1",
+      "data": "14-12-2027",
+      "descricao": "Último dia letivo do semestre."
+    },
+    {
+      "titulo": "Semana de Provas Finais - 2027/1",
+      "data": "15-12-2027 à 21-12-2027",
+      "descricao": "Semana de Provas Finais."
+    }
   ]
 }
